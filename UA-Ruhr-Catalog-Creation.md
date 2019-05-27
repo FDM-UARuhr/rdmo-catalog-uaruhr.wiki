@@ -58,9 +58,11 @@ The content information of all catalogs is saved in the tools/cat_member.yaml fi
 ```
 catalogs:                                          # first dictionary entry, information about catalogs
 - - ua_ruhr                                        # start of the list, key of the first catalog
-  - UA Ruhr                                        # name of the first catalog 
+  - UA Ruhr                                        # name of the first catalog (english)
+  - UA Ruhr                                        # name of the first catalog (german)
 - - consultation                                   # key of the second catalog
-  - UA Ruhr-Consultation                           # name of the second catalog
+  - UA Ruhr-Consultation                           # name of the second catalog (english)
+  - UA Ruhr-Beratung                               # name of the second catalog (german)
 ua_ruhr/general/topic-research_question/title:     # second dictionary entry, question identifier `path`
   ua_ruhr: true                                    # first sub-dictionary entry, determines content of the catalog
   consultation: true                               # second sub-dictionary entry
@@ -78,10 +80,10 @@ Here are some important assumptions and choices made by the script.
   - a) [LXML](https://lxml.de/)
   - b) [PyYAML](https://pyyaml.org/)
 - the provided information is in the same directory as the script
-- there is an existing output directory called rdmorganiser/questions/
+- there is an existing output directory relative to the script in  ../rdmorganiser/questions/
 - for every question in all_questions.xml there is an entry in cat_member.yaml
-- there is no sorting of questions needed in either of the above mentioned files
-- there are only unique path and uri values in both files
+- there is no sorting of questions needed in either of the above-mentioned files
+- there are only unique paths and URI values in both files
 - each entry for a question in the yaml file has information about **all** catalogs that are mentioned at the top of the file
 - both files are valid XML and YAML, respectively
 - the only namespace is "http://purl.org/dc/elements/1.1/"
