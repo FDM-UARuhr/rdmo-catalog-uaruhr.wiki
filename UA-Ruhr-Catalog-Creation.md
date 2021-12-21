@@ -1,3 +1,4 @@
+This is a copy of https://github.com/FDM-UARuhr/rdmo-catalog-uaruhr/blob/master/tools/README.md#automatized-catalog-generation
 # Catalog Generation
 ## Quick Guide
 - implement changes regarding content and presentation to tools/all_questions.xml
